@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Full dataset is too large, ignore everything by default
+dataset/lidc_2d/images/**
+dataset/lidc_2d/labels/**
+
+# Keep only the small demo validation files
+!dataset/lidc_2d/images/
+!dataset/lidc_2d/images/val/
+!dataset/lidc_2d/images/val/LIDC-IDRI-0264_z120.npy
+!dataset/lidc_2d/images/val/LIDC-IDRI-0819_z303.npy
+!dataset/lidc_2d/images/val/LIDC-IDRI-0313_z169.npy
+!dataset/lidc_2d/images/val/LIDC-IDRI-0002_z187.npy
+!dataset/lidc_2d/images/val/LIDC-IDRI-0479_z150.npy
+
+!dataset/lidc_2d/labels/
+!dataset/lidc_2d/labels/val/
+!dataset/lidc_2d/labels/val/LIDC-IDRI-0264_z120.npy
+!dataset/lidc_2d/labels/val/LIDC-IDRI-0819_z303.npy
+!dataset/lidc_2d/labels/val/LIDC-IDRI-0313_z169.npy
+!dataset/lidc_2d/labels/val/LIDC-IDRI-0002_z187.npy
+!dataset/lidc_2d/labels/val/LIDC-IDRI-0479_z150.npy
+
+!dataset/lidc_2d/metadata.csv
+
+# Generated inference outputs
+runs/lidc_inference/*_prob.npy
+runs/lidc_inference/*_pred.npy
+runs/lidc_inference/*_inference.json
+
+# Temporary files
+*.tmp
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store

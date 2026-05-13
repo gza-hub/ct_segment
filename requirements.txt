@@ -1,0 +1,11 @@
+torch
+torchvision
+numpy
+scipy
+scikit-image
+opencv-python
+pydicom
+matplotlib
+pandas
+Pillow
+pylidc

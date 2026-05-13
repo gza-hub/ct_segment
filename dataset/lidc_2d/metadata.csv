@@ -1,0 +1,6 @@
+patient_id,split,z_index,is_positive,mask_pixels,image_path,label_path,cluster_count
+LIDC-IDRI-0002,val,187,1,825,images/val/LIDC-IDRI-0002_z187.npy,labels/val/LIDC-IDRI-0002_z187.npy,1
+LIDC-IDRI-0264,val,120,1,175,images/val/LIDC-IDRI-0264_z120.npy,labels/val/LIDC-IDRI-0264_z120.npy,2
+LIDC-IDRI-0313,val,169,1,685,images/val/LIDC-IDRI-0313_z169.npy,labels/val/LIDC-IDRI-0313_z169.npy,1
+LIDC-IDRI-0479,val,150,0,0,images/val/LIDC-IDRI-0479_z150.npy,labels/val/LIDC-IDRI-0479_z150.npy,4
+LIDC-IDRI-0819,val,303,1,542,images/val/LIDC-IDRI-0819_z303.npy,labels/val/LIDC-IDRI-0819_z303.npy,3

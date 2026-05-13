@@ -1,0 +1,32 @@
+{
+  "dataset_root": "dataset\\lidc_2d",
+  "split": "val",
+  "checkpoint": "D:\\szakdoga\\Szakdoga\\runs\\lidc_unet_baseline\\best_model.pt",
+  "device": "cuda",
+  "thresholds": [
+    0.7
+  ],
+  "postprocess_lung_mask": true,
+  "min_object_area": 25,
+  "summaries": [
+    {
+      "threshold": 0.7,
+      "postprocess_lung_mask": true,
+      "min_object_area": 25,
+      "checkpoint_best_val_dice": 0.5610382385964597,
+      "samples": 10609,
+      "positive_slices": 3055,
+      "negative_slices": 7554,
+      "mean_dice_all": 0.6442798349038595,
+      "mean_iou_all": 0.6264779185959344,
+      "mean_dice_positive": 0.3254221828134358,
+      "mean_iou_positive": 0.2636020420243104,
+      "mean_precision_positive": 0.3671988861184858,
+      "mean_recall_positive": 0.3540608475362281,
+      "false_positive_negative_slices": 1713,
+      "false_positive_rate_negative_slices": 0.22676727561556792,
+      "mean_pred_pixels_on_negative_slices": 22.73431294678316,
+      "mean_pred_pixels_on_positive_slices": 92.79509001636661
+    }
+  ]
+}
